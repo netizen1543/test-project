@@ -1,0 +1,1 @@
+# Requirements - aucune dependance externe pour ce projet simple
